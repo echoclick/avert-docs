@@ -1,0 +1,54 @@
+---
+title: Trending & Discovery
+description: Discover trending tokens and narratives across the Avert platform.
+---
+
+The trending system aggregates intelligence across the entire Avert platform, surfacing the most discussed tokens and narratives at any given moment.
+
+## How Trending Works
+
+Every 90 seconds, Avert's background scanner:
+
+1. Scans all users' hives across the platform
+2. Generates pills from the aggregate data
+3. Identifies tokens being discussed across multiple independent hives
+4. Subscribes trending tokens to live price feeds via Birdeye WebSocket
+
+The result is a **platform-wide signal** — when multiple users' hives independently surface the same narrative, it's a strong indicator.
+
+{/* IMAGE_PLACEHOLDER: Trending page showing top trending tokens with price charts, mention counts, and narrative labels */}
+
+## Migration Tracking
+
+Avert monitors Solana DEX programs in real-time for new token migrations:
+
+- **Raydium** — New liquidity pool creation
+- **PumpSwap** — Tokens graduating from pump.fun
+- **Meteora** — New pool deployments
+
+Each migrated token is enriched with:
+- DexScreener data (price, volume, market cap, liquidity)
+- Holder health analysis (distribution, top-10% concentration)
+- Scam detection flags
+- Social signal matching (does this token match any active pills?)
+
+Avert maintains a rolling store of the ~200 most recently migrated tokens, continuously updated.
+
+## Discovery Signals
+
+| Signal | Description |
+|--------|-------------|
+| **Narrative match** | Token symbol/name matches an active pill topic |
+| **Multi-hive convergence** | Same token surfaces in pills from different users' hives |
+| **Migration + social** | Newly migrated token appears simultaneously with social discussion |
+| **Volume spike** | Sudden trading volume increase on a trending token |
+
+## Using Trending Data
+
+- **Dashboard** — Trending tokens appear as recommendations alongside your pills
+- **Terminal** — Filter for trending tokens with active narrative backing
+- **Autobot** — Automatically evaluates trending tokens against your trading criteria
+
+## Investigate
+
+When you spot an interesting pill or trending token, use the **Investigate** feature to run a web search for additional context. Avert queries the web and returns relevant snippets to help you make an informed decision.

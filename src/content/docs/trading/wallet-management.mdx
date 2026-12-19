@@ -1,0 +1,64 @@
+---
+title: Wallet Management
+description: Creating, importing, and managing wallets in Avert.
+---
+
+Avert includes built-in wallet management for both Solana and EVM chains. Your private keys are encrypted with AES-256-GCM and stored securely.
+
+## Auto-Generated Wallets
+
+When you first sign in, Avert automatically creates:
+- **One Solana wallet** — For trading on Solana DEXes via Jupiter
+- **One EVM wallet** — For trading on Ethereum, Base, and Robinhood chain via Uniswap V3
+
+You can start using these immediately by depositing funds.
+
+## Creating Additional Wallets
+
+1. Go to **Settings → Wallets**
+2. Click **Create Wallet**
+3. Select the chain type (Solana or EVM)
+4. Your new wallet is generated and encrypted automatically
+
+{/* IMAGE_PLACEHOLDER: Wallet management page showing Solana and EVM wallets with balances and addresses */}
+
+## Importing a Wallet
+
+Bring your existing wallet into Avert:
+
+1. Go to **Settings → Wallets**
+2. Click **Import Wallet**
+3. Paste your private key
+4. The wallet is encrypted and stored
+
+:::caution
+Only import wallets you're comfortable using within Avert. While private keys are encrypted with AES-256-GCM, it's good practice to use a dedicated trading wallet rather than your main holdings wallet.
+:::
+
+## Exporting a Wallet
+
+To export your private key:
+
+1. Go to **Settings → Wallets**
+2. Select the wallet
+3. Click **Export Private Key**
+4. Copy and store it securely
+
+## Multi-Wallet Support
+
+You can have multiple wallets per chain. Set an **active wallet** for each chain — this is the wallet used when executing trades.
+
+## Spending Limits
+
+Protect yourself with configurable spending limits:
+
+- **Daily limit** — Maximum total spend per 24-hour period
+- **Per-trade limit** — Maximum amount for a single swap
+
+These limits apply to both manual trades and [Autobot](/trading/autobot/) automated trades.
+
+## Security
+
+- **Encryption** — All private keys are encrypted with AES-256-GCM
+- **Session-bound** — Wallet access is tied to your authenticated session
+- **No custody** — Avert never has access to your unencrypted keys outside your session

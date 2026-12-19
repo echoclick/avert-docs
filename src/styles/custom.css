@@ -1,0 +1,73 @@
+/* Avert brand colors — dark-first palette */
+:root {
+	--sl-color-accent-low: #1a1033;
+	--sl-color-accent: #8B5CF6;
+	--sl-color-accent-high: #c4b5fd;
+	--sl-color-white: #ffffff;
+	--sl-color-gray-1: #eceef2;
+	--sl-color-gray-2: #c0c2c7;
+	--sl-color-gray-3: #888b96;
+	--sl-color-gray-4: #545861;
+	--sl-color-gray-5: #353841;
+	--sl-color-gray-6: #24272f;
+	--sl-color-black: #15161a;
+}
+
+[data-theme='light'] {
+	--sl-color-accent-low: #ede9fe;
+	--sl-color-accent: #7c3aed;
+	--sl-color-accent-high: #4c1d95;
+	--sl-color-white: #15161a;
+	--sl-color-gray-1: #24272f;
+	--sl-color-gray-2: #353841;
+	--sl-color-gray-3: #545861;
+	--sl-color-gray-4: #888b96;
+	--sl-color-gray-5: #c0c2c7;
+	--sl-color-gray-6: #eceef2;
+	--sl-color-black: #ffffff;
+}
+
+/* Landing page card grid */
+.card-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+	gap: 1rem;
+	padding: 1rem 0;
+}
+
+.card-grid > .card {
+	background: var(--sl-color-gray-6);
+	border: 1px solid var(--sl-color-gray-5);
+	border-radius: 0.75rem;
+	padding: 1.25rem;
+	transition: border-color 0.2s, transform 0.2s;
+}
+
+.card-grid > .card:hover {
+	border-color: var(--sl-color-accent);
+	transform: translateY(-2px);
+}
+
+.card-grid > .card h3 {
+	margin: 0 0 0.5rem;
+	font-size: 1.1rem;
+}
+
+.card-grid > .card p {
+	margin: 0;
+	color: var(--sl-color-gray-3);
+	font-size: 0.9rem;
+}
+
+/* Hero section */
+.hero-section {
+	text-align: center;
+	padding: 2rem 0 3rem;
+}
+
+.hero-section .tagline {
+	color: var(--sl-color-accent);
+	font-size: 1.15rem;
+	font-weight: 500;
+	margin-top: 0.5rem;
+}

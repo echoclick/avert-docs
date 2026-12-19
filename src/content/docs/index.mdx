@@ -1,40 +1,51 @@
 ---
-title: Welcome to Starlight
-description: Get started building your docs site with Starlight.
-template: splash # Remove or comment out this line to display the site sidebar on this page.
+title: Documentation
+description: Your guide to Avert — the social intelligence-driven crypto discovery platform.
+template: splash
 hero:
-  tagline: Congrats on setting up a new Starlight project!
-  image:
-    file: ../../assets/houston.webp
+  tagline: Find coins before they find you.
   actions:
-    - text: Example Guide
-      link: /guides/example/
+    - text: Get Started
+      link: /getting-started/what-is-avert/
       icon: right-arrow
-    - text: Read the Starlight docs
-      link: https://starlight.astro.build
-      icon: external
+      variant: primary
+    - text: View Features
+      link: /features/dashboard-feed/
       variant: minimal
 ---
 
-import { Card, CardGrid } from '@astrojs/starlight/components';
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
 
-## Next steps
+## Explore the Guides
 
-<CardGrid stagger>
-	<Card title="Update content" icon="pencil">
-		Edit `src/content/docs/index.mdx` to see this page change.
+<CardGrid>
+	<Card title="Getting Started" icon="rocket">
+		Learn what Avert is, create your account, and set up your first hives.
+
+		[Start here →](/getting-started/what-is-avert/)
 	</Card>
-	<Card title="Change page layout" icon="document">
-		Delete `template: splash` in `src/content/docs/index.mdx` to display a
-		sidebar on this page.
+	<Card title="Core Features" icon="puzzle">
+		Dashboard, hives, pills, attention tracking, and trending discovery.
+
+		[Explore features →](/features/dashboard-feed/)
 	</Card>
-	<Card title="Add new content" icon="add-document">
-		Add Markdown or MDX files to `src/content/docs` to create new pages.
+	<Card title="Trading" icon="random">
+		Wallets, token swaps, autobot, and portfolio tracking across chains.
+
+		[Start trading →](/trading/wallet-management/)
 	</Card>
-	<Card title="Configure your site" icon="setting">
-		Edit your `sidebar` and other config in `astro.config.mjs`.
+	<Card title="Terminal" icon="laptop">
+		Charts, order execution, token research, and on-chain analytics.
+
+		[Open terminal →](/terminal/using-the-terminal/)
 	</Card>
-	<Card title="Read the docs" icon="open-book">
-		Learn more in [the Starlight Docs](https://starlight.astro.build/).
-	</Card>
+</CardGrid>
+
+## Useful References
+
+<CardGrid>
+	<LinkCard title="FAQ" description="Answers to common questions." href="/resources/faq/" />
+	<LinkCard title="Troubleshooting" description="Fix common issues." href="/resources/troubleshooting/" />
+	<LinkCard title="Support" description="Get help from the team." href="/resources/support/" />
+	<LinkCard title="Supported Chains" description="Solana, Ethereum, Base, and more." href="/chains/solana/" />
 </CardGrid>
