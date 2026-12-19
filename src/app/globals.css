@@ -57,6 +57,14 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+/* Logo theme */
+.avert-logo {
+  filter: brightness(0) invert(1);
+}
+[data-theme='light'] .avert-logo {
+  filter: brightness(0);
+}
+
 /* Scrollbar */
 ::-webkit-scrollbar { width: 6px; }
 ::-webkit-scrollbar-track { background: transparent; }

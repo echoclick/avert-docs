@@ -53,7 +53,7 @@ export function HomeContent() {
       {/* Hero */}
       <header className="mb-16">
         <div className="flex items-center gap-2.5 mb-6">
-          <img src="/logo.svg" alt="Avert" width="22" height="22" style={{ filter: 'brightness(0) invert(1)' }} />
+          <img src="/logo.svg" alt="Avert" width="22" height="22" className="avert-logo" />
           <span className="text-sm font-medium" style={{ color: 'var(--text-secondary)' }}>
             Documentation
           </span>

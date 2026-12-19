@@ -27,7 +27,7 @@ export function Header({ onMenuToggle }: { onMenuToggle?: () => void }) {
         )}
 
         <Link href="/" className="flex items-center gap-2.5 text-[var(--text-primary)] no-underline">
-          <img src="/logo.svg" alt="Avert" width="22" height="22" style={{ filter: 'brightness(0) invert(1)' }} />
+          <img src="/logo.svg" alt="Avert" width="22" height="22" className="avert-logo" />
           <span className="font-semibold text-sm" style={{ color: 'var(--text-secondary)' }}>Documentation</span>
         </Link>
       </div>
