@@ -58,7 +58,7 @@ export function Header({ onMenuToggle }: { onMenuToggle?: () => void }) {
         <a
           href="https://avert.click"
           className="hidden md:inline-flex items-center px-3.5 py-1.5 text-xs font-medium rounded-md transition-colors"
-          style={{ background: 'var(--accent)', color: '#fff' }}
+          style={{ background: '#fff', color: 'var(--bg-primary)' }}
         >
           Open Avert
         </a>

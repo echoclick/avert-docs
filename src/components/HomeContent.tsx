@@ -67,8 +67,8 @@ export function HomeContent() {
         <div className="flex items-center gap-3 mt-6">
           <a
             href="https://avert.click"
-            className="inline-flex items-center px-5 py-2.5 text-sm font-medium rounded-lg text-white transition-colors"
-            style={{ background: 'var(--accent)' }}
+            className="inline-flex items-center px-5 py-2.5 text-sm font-medium rounded-lg transition-colors"
+            style={{ background: '#fff', color: 'var(--bg-primary)' }}
           >
             Open Avert
           </a>
