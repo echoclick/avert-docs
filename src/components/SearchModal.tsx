@@ -45,7 +45,7 @@ export function SearchTrigger() {
         style={{
           background: 'var(--bg-tertiary)',
           color: 'var(--text-tertiary)',
-          border: '1px solid var(--border-color)',
+          border: 'none',
         }}
       >
         <svg width="14" height="14" viewBox="0 0 512 512" fill="currentColor">

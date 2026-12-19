@@ -117,7 +117,6 @@ export function HomeContent() {
               className="group block p-5 rounded-xl transition-colors no-underline"
               style={{
                 background: 'var(--bg-card)',
-                border: '1px solid var(--border-color)',
               }}
             >
               <div className="mb-3" style={{ color: 'var(--accent)' }}><Icon name={s.icon} /></div>
@@ -145,7 +144,6 @@ export function HomeContent() {
               className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg text-sm transition-colors no-underline"
               style={{
                 background: 'var(--bg-card)',
-                border: '1px solid var(--border-color)',
                 color: 'var(--text-secondary)',
               }}
             >
