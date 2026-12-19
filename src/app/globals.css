@@ -3,19 +3,19 @@
 @tailwind utilities;
 
 :root {
-  --bg-primary: #0b0d14;
-  --bg-secondary: #0f1118;
-  --bg-tertiary: #151823;
-  --bg-card: #12141f;
-  --bg-card-hover: #191c2a;
-  --text-primary: #e8eaf0;
-  --text-secondary: #9ba1b0;
-  --text-tertiary: #6b7280;
-  --accent: #8B5CF6;
-  --accent-hover: #7C3AED;
-  --accent-muted: rgba(139, 92, 246, 0.15);
-  --border-color: #1e2130;
-  --border-hover: #2a2d42;
+  --bg-primary: #050506;
+  --bg-secondary: #0a0a0b;
+  --bg-tertiary: #111113;
+  --bg-card: #0c0c0e;
+  --bg-card-hover: #18181b;
+  --text-primary: #e4e4e7;
+  --text-secondary: #a1a1aa;
+  --text-tertiary: #71717a;
+  --accent: #c084fc;
+  --accent-hover: #a855f7;
+  --accent-muted: rgba(192, 132, 252, 0.12);
+  --border-color: #27272a;
+  --border-hover: #3f3f46;
   --header-height: 56px;
   --sidebar-width: 272px;
   --toc-width: 224px;
@@ -50,7 +50,7 @@ html {
 }
 
 body {
-  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-family: 'Satoshi', 'Inter', system-ui, -apple-system, sans-serif;
   background: var(--bg-primary);
   color: var(--text-primary);
   line-height: 1.7;
