@@ -22,44 +22,44 @@ const sections = [
     title: 'Getting Started',
     description: 'Set up your account and learn the basics',
     href: '/docs/getting-started/what-is-avert',
-    icon: 'rocket',
+    icon: '🚀',
   },
   {
     title: 'Core Features',
     description: 'Dashboard, hives, pills, and social intelligence',
     href: '/docs/core-features/dashboard-and-feed',
-    icon: 'zap',
+    icon: '⚡',
   },
   {
     title: 'Trading',
     description: 'Wallets, swaps, autobot, and portfolio tracking',
     href: '/docs/trading/wallet-management',
-    icon: 'wallet',
+    icon: '💰',
   },
   {
     title: 'Supported Chains',
     description: 'Solana, Ethereum, Base, and Robinhood Chain',
     href: '/docs/supported-chains/solana',
-    icon: 'link',
+    icon: '🔗',
   },
   {
     title: 'Terminal',
     description: 'Token research and trading interface',
     href: '/docs/terminal/using-the-terminal',
-    icon: 'terminal',
+    icon: '🖥️',
   },
   {
     title: 'Settings',
     description: 'Customize appearance, alerts, and account preferences',
     href: '/docs/settings/appearance-and-themes',
-    icon: 'settings',
+    icon: '⚙️',
   },
 ];
 
 const references = [
-  { title: 'FAQ', href: '/docs/resources/faq', icon: 'help' },
-  { title: 'Troubleshooting', href: '/docs/resources/troubleshooting', icon: 'wrench' },
-  { title: 'Support', href: '/docs/resources/support', icon: 'chat' },
+  { title: 'FAQ', href: '/docs/resources/faq', icon: '❓' },
+  { title: 'Troubleshooting', href: '/docs/resources/troubleshooting', icon: '🔧' },
+  { title: 'Support', href: '/docs/resources/support', icon: '💬' },
 ];
 
 export function HomeContent() {
@@ -119,7 +119,7 @@ export function HomeContent() {
                 background: 'var(--bg-card)',
               }}
             >
-              <div className="mb-3" style={{ color: 'var(--accent)' }}><Icon name={s.icon} /></div>
+              <div className="text-2xl mb-3">{s.icon}</div>
               <div className="font-medium text-sm mb-1" style={{ color: 'var(--text-primary)' }}>
                 {s.title}
               </div>
@@ -147,7 +147,7 @@ export function HomeContent() {
                 color: 'var(--text-secondary)',
               }}
             >
-              <span style={{ color: 'var(--accent)' }}><Icon name={r.icon} size={18} /></span>
+              <span>{r.icon}</span>
               {r.title}
             </Link>
           ))}
