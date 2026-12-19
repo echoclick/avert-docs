@@ -106,30 +106,30 @@ Avert sits at the intersection of social intelligence and crypto trading. Rather
 ## How It Works
 
 1. **Monitor** — Avert connects to Twitter/X via real-time WebSocket, tracking tweets, deletions, edits, follow changes, and more from accounts you choose to watch.
-2. **Cluster** — Using NLP and AI (Claude Haiku), Avert groups related posts across multiple accounts into "pills" — narrative clusters that show when multiple influencers are discussing the same topic.
+2. **Cluster** — Using NLP and AI, Avert groups related posts across multiple accounts into "pills" — narrative clusters that show when multiple influencers are discussing the same topic.
 3. **Match** — Pills are cross-referenced against newly migrated tokens (from pump.fun to Raydium/PumpSwap), surfacing tradeable opportunities linked to emerging narratives.
-4. **Trade** — With integrated wallets and swap execution via Jupiter (Solana) and Uniswap V3 (EVM), you can act on signals without leaving the platform.
+4. **Trade** — With integrated wallets and swap execution on Solana and EVM chains, you can act on signals without leaving the platform.
 
 ## Key Features
 
 - **Real-time Social Feed** — Live Twitter feed filtered by your tracked accounts
 - **Hive System** — Organize accounts into named groups for targeted intelligence
 - **Pill/Signal System** — AI-validated narrative clustering across accounts
-- **Integrated Trading** — Jupiter-powered swaps on Solana, Uniswap V3 on EVM
+- **Integrated Trading** — Integrated swaps on Solana, DEX routing on EVM
 - **Autobot** — Automated trading engine with sophisticated entry/exit logic
 - **Migration Tracking** — Real-time monitoring of new DEX pool creation
 - **Terminal** — Full-featured token research and trading interface
 
 ## Tech Stack
 
-Avert is built with Next.js 14, using Redis for persistence and caching, 1322.io WebSocket for social data, and Anthropic Claude Haiku for AI clustering. Authentication is handled through Privy (Phantom wallet and Gmail).
+Avert uses real-time social data feeds, AI-powered clustering, and wallet-based authentication (Phantom wallet and Gmail).
 `,
   },
   {
     slug: 'creating-an-account',
     category: 'getting-started',
     title: 'Creating an Account',
-    description: 'Sign up for Avert using Phantom wallet or Gmail through Privy authentication.',
+    description: 'Sign up for Avert using Phantom wallet or Gmail.',
     content: `
 ## Prerequisites
 
@@ -146,7 +146,7 @@ Avert is built with Next.js 14, using Redis for persistence and caching, 1322.io
 
 4. Choose your authentication method:
    - **Phantom Wallet** — Connect your Phantom browser extension and sign the authentication message
-   - **Gmail** — Sign in with your Google account through Privy
+   - **Gmail** — Sign in with your Google account
 
 5. Once authenticated, Avert will automatically:
    - Create your user profile
@@ -264,7 +264,7 @@ The Dashboard is your command center in Avert. It displays a real-time feed of p
 
 ## Real-Time Feed
 
-Avert connects to Twitter/X via WebSocket through the 1322.io API, providing instant updates:
+Avert connects to Twitter/X via real-time social data feeds, providing instant updates:
 
 - **New tweets** appear immediately as they're posted
 - **Deleted tweets** are flagged with a deletion indicator — often a valuable signal
@@ -367,7 +367,7 @@ Pills are Avert's crown jewel feature. They represent **narrative clusters** —
 
 1. **Entity Extraction** — Avert extracts tickers, hashtags, mentions, and URLs from each post
 2. **Story Clustering** — Posts are grouped by stemmed word similarity (≥65% overlap threshold) and entity overlap
-3. **AI Validation** — Claude Haiku validates clusters, splitting or removing false groupings
+3. **AI Validation** — Our AI engine validates clusters, splitting or removing false groupings
 4. **Headline Generation** — Each validated pill gets a news-style headline label
 5. **Token Matching** — Pills are cross-referenced against newly migrated tokens by symbol/name overlap
 
@@ -401,7 +401,7 @@ Click **Investigate** on any pill to run a web search for additional context. Th
 
 ## Caching
 
-- Pills are cached for **5 minutes** in Redis
+- Pills are cached for **5 minutes**
 - The trending scanner runs every **90 seconds**
 - AI-generated labels are cached for **4 hours**
 `,
@@ -464,12 +464,12 @@ The Trending Scanner is a platform-wide intelligence system that runs in the bac
 
 1. **Background scanning** — Every 90 seconds, Avert scans all active hives
 2. **Cross-user aggregation** — Pills are generated across the entire platform
-3. **Token subscription** — Recommended tokens from trending pills are automatically subscribed to Birdeye WebSocket for live price tracking
-4. **Redis caching** — Results are cached for performance
+3. **Token subscription** — Recommended tokens from trending pills are automatically subscribed to live price feeds for real-time tracking
+4. **Caching** — Results are cached for performance
 
 ## Migration Tracking
 
-A key component of discovery is **migration tracking**. Avert monitors Solana DEX program logs via Helius WebSocket for new pool creation events on:
+A key component of discovery is **migration tracking**. Avert monitors Solana DEX program logs for new pool creation events on:
 
 - **Raydium**
 - **PumpSwap**
@@ -478,7 +478,7 @@ A key component of discovery is **migration tracking**. Avert monitors Solana DE
 When a token migrates from pump.fun to a DEX, Avert:
 
 1. Detects the pool creation event
-2. Enriches the token data via DexScreener
+2. Enriches the token data via on-chain data providers
 3. Analyzes holder health and distribution
 4. Runs scam detection checks
 5. Maintains a rolling store of ~200 newest migrated tokens
@@ -514,12 +514,12 @@ Avert includes built-in wallet management for both Solana and EVM chains. Wallet
 ### Solana Wallets
 - Used for trading on Raydium, PumpSwap, and other Solana DEXs
 - Funded with SOL
-- Support Jupiter-powered swaps
+- Support integrated swaps
 
 ### EVM Wallets
-- Used for trading on Uniswap V3 (Robinhood Chain, Ethereum, Base)
+- Used for trading on EVM chains (Robinhood Chain, Ethereum, Base)
 - Funded with ETH or native chain token
-- Support Uniswap V3 swaps
+- Support EVM DEX swaps
 
 ## Creating Wallets
 
@@ -570,7 +570,7 @@ You can maintain multiple wallets per chain and select which wallet is active fo
     slug: 'swapping-tokens',
     category: 'trading',
     title: 'Swapping Tokens',
-    description: 'Execute token swaps directly within Avert using Jupiter and Uniswap V3.',
+    description: 'Execute token swaps directly within Avert on Solana and EVM chains.',
     content: `
 ## Overview
 
@@ -578,9 +578,9 @@ Avert integrates swap execution directly into the platform, so you can act on si
 
 <!-- IMAGE_PLACEHOLDER: Swap interface in the terminal -->
 
-## Solana Swaps (Jupiter)
+## Solana Swaps
 
-Avert uses Jupiter for all Solana swaps:
+Avert uses integrated DEX routing for all Solana swaps:
 
 - **Buy currencies** — SOL or USDC
 - **Preset amounts** — Quick-select common trade sizes
@@ -595,9 +595,9 @@ Avert uses Jupiter for all Solana swaps:
 4. Enter the amount or select a preset
 5. Review the quote and click **Swap**
 
-## EVM Swaps (Uniswap V3)
+## EVM Swaps
 
-For EVM-compatible chains, Avert uses Uniswap V3:
+For EVM-compatible chains, Avert uses integrated swap routing:
 
 - **Supported chains** — Robinhood Chain (primary), with Ethereum and Base planned
 - **Quote + swap** — Get a quote before confirming
@@ -706,7 +706,7 @@ Avert provides portfolio tracking across all your connected wallets, giving you 
 
 ### Position Tracking
 - View all active token positions across wallets
-- Real-time price updates via Birdeye WebSocket
+- Real-time price updates via live price feeds
 - Unrealized P&L calculations
 
 ### Trade History
@@ -748,7 +748,7 @@ Solana is Avert's **primary and most fully supported chain**. All core features 
 | Feature | Status |
 |---------|--------|
 | Wallet creation/import | ✅ Full |
-| Jupiter swaps | ✅ Full |
+| Solana swaps | ✅ Full |
 | Migration tracking | ✅ Full |
 | Token recommendations | ✅ Full |
 | Autobot | ✅ Full |
@@ -765,14 +765,14 @@ Avert monitors and supports trading on:
 
 ## RPC & Infrastructure
 
-- **Helius RPC** — High-performance Solana RPC for transaction execution
-- **Helius WebSocket** — Real-time monitoring of DEX program logs for migration detection
-- **Birdeye WebSocket** — Live token price streaming
-- **DexScreener** — Token data enrichment
+- **Solana RPC** — High-performance RPC for transaction execution
+- **On-Chain Monitoring** — Real-time monitoring of DEX program logs for migration detection
+- **Price Feeds** — Live token price streaming
+- **Market Data** — Token data enrichment
 
 ## Trading Details
 
-- **Swap Engine** — Jupiter aggregator
+- **Swap Engine** — Integrated DEX routing
 - **Buy Currencies** — SOL, USDC
 - **Platform Fee** — 0.8% per trade
 - **Priority Fees** — Configurable for transaction speed
@@ -786,7 +786,7 @@ For the best experience with Avert, Solana is the recommended chain. It has the 
     slug: 'ethereum',
     category: 'supported-chains',
     title: 'Ethereum',
-    description: 'EVM wallet support and planned Uniswap V3 integration on Ethereum.',
+    description: 'EVM wallet support and planned DEX integration on Ethereum.',
     content: `
 ## Ethereum on Avert
 
@@ -801,7 +801,7 @@ Ethereum support in Avert currently focuses on wallet management, with trading f
 | Wallet creation/import | ✅ Full |
 | Wallet export | ✅ Full |
 | Balance checking | ✅ Full |
-| Uniswap V3 swaps | 🔜 Planned |
+| EVM DEX swaps | 🔜 Planned |
 | Migration tracking | 🔜 Planned |
 
 ## Wallet Management
@@ -814,7 +814,7 @@ You can create and manage Ethereum wallets within Avert:
 4. Use the wallet address to receive ETH
 
 :::info
-Full Ethereum trading support via Uniswap V3 is on the roadmap. Currently, the EVM trading infrastructure is primarily built for Robinhood Chain.
+Full Ethereum trading support via integrated DEX routing is on the roadmap. Currently, the EVM trading infrastructure is primarily built for Robinhood Chain.
 :::
 `,
   },
@@ -857,11 +857,11 @@ Base trading support is planned for a future update. Your EVM wallets in Avert a
     slug: 'robinhood-chain',
     category: 'supported-chains',
     title: 'Robinhood Chain',
-    description: 'EVM trading support on Robinhood Chain via Uniswap V3.',
+    description: 'EVM trading support on Robinhood Chain.',
     content: `
 ## Robinhood Chain on Avert
 
-Robinhood Chain is the first EVM chain with active trading support in Avert, using Uniswap V3 for swap execution.
+Robinhood Chain is the first EVM chain with active trading support in Avert, using integrated DEX routing for swap execution.
 
 <!-- IMAGE_PLACEHOLDER: Robinhood Chain trading in terminal -->
 
@@ -870,13 +870,13 @@ Robinhood Chain is the first EVM chain with active trading support in Avert, usi
 | Feature | Status |
 |---------|--------|
 | Wallet creation/import | ✅ Full |
-| Uniswap V3 swaps | ✅ Partial |
+| EVM DEX swaps | ✅ Partial |
 | Token research | ✅ Full |
 | Terminal support | ✅ Full |
 
 ## Trading on Robinhood Chain
 
-Avert supports buying and selling tokens on Robinhood Chain through Uniswap V3:
+Avert supports buying and selling tokens on Robinhood Chain:
 
 1. Open the **Terminal** for a Robinhood Chain token
 2. Select your EVM wallet
@@ -885,7 +885,7 @@ Avert supports buying and selling tokens on Robinhood Chain through Uniswap V3:
 
 ## Technical Details
 
-- **DEX** — Uniswap V3
+- **DEX** — Integrated swap protocol
 - **Quote + Swap** — Full quote system before execution
 - **Fee collection** — Platform fees applied to trades
 
@@ -962,9 +962,9 @@ Avert provides several tools for researching tokens before trading.
 
 <!-- IMAGE_PLACEHOLDER: Token research data display -->
 
-## DexScreener Integration
+## Market Data Integration
 
-Avert enriches token data via DexScreener, providing:
+Avert enriches token data via on-chain data providers, providing:
 
 - Current price and 24h change
 - Trading volume
@@ -1140,7 +1140,7 @@ Advanced users can customize the AI summary prompt used for pill generation:
 
 1. Go to **Settings > Advanced**
 2. Edit the **Custom AI Prompt** field
-3. This modifies how Claude Haiku processes and labels your pills
+3. This modifies how our AI engine processes and labels your pills
 
 :::warning
 Modifying the AI prompt can affect pill quality. The default prompt is optimized for crypto narrative detection.
@@ -1170,7 +1170,7 @@ Avert primarily supports **Solana** with full trading capabilities. **Robinhood 
 ## Trading
 
 ### What is the trading fee?
-0.8% per trade on Solana (via Jupiter). The fee is split 65% buyback / 35% treasury.
+0.8% per trade on Solana. The fee is split 65% buyback / 35% treasury.
 
 ### Can I use my existing wallets?
 Yes, you can import existing wallets by providing the private key. Keys are encrypted with AES-256-GCM.
@@ -1190,7 +1190,7 @@ Pills are narrative clusters — when 2+ tracked accounts discuss the same topic
 The trending scanner runs every 90 seconds. Pills are cached for 5 minutes. AI labels are cached for 4 hours.
 
 ### Can I track any Twitter account?
-Yes, you can add any public Twitter/X account to your tracked accounts list. The platform monitors them via the 1322.io API.
+Yes, you can add any public Twitter/X account to your tracked accounts list. The platform monitors them via our real-time social data infrastructure.
 
 ### What is a hive?
 A hive is a named group of tracked accounts that generates its own independent intelligence feed and pills.
