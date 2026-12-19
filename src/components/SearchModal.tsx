@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useEffect, useCallback, useRef } from 'react';
+import { createPortal } from 'react-dom';
 import { useRouter } from 'next/navigation';
 import { buildSearchIndex, type SearchEntry } from '@/data/docs';
 
@@ -58,7 +59,7 @@ export function SearchTrigger() {
           ⌘K
         </kbd>
       </button>
-      {open && <SearchDialog onClose={() => setOpen(false)} />}
+      {open && typeof document !== 'undefined' && createPortal(<SearchDialog onClose={() => setOpen(false)} />, document.body)}
     </>
   );
 }
