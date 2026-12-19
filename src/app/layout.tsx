@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     description: 'Find coins before they find you.',
   },
   icons: {
-    icon: '/favicon.ico',
+    icon: '/favicon.png',
   },
 };
 
