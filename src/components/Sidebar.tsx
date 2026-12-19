@@ -20,7 +20,7 @@ export function Sidebar({ isOpen, onClose }: { isOpen: boolean; onClose: () => v
 
       <aside
         className={`
-          fixed top-14 bottom-0 z-40 overflow-y-auto
+          fixed top-14 bottom-0 z-40 overflow-y-auto sidebar-scroll
           w-[var(--sidebar-width)] border-r
           transition-transform duration-200
           lg:translate-x-0

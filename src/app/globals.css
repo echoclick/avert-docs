@@ -65,11 +65,15 @@ body {
   filter: brightness(0);
 }
 
-/* Scrollbar */
+/* Scrollbar - main content */
 ::-webkit-scrollbar { width: 6px; }
 ::-webkit-scrollbar-track { background: transparent; }
 ::-webkit-scrollbar-thumb { background: var(--border-color); border-radius: 3px; }
 ::-webkit-scrollbar-thumb:hover { background: var(--border-hover); }
+
+/* Hide sidebar scrollbar */
+.sidebar-scroll::-webkit-scrollbar { display: none; }
+.sidebar-scroll { -ms-overflow-style: none; scrollbar-width: none; }
 
 /* Article content styles */
 .doc-content h2 {
